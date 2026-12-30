@@ -1,0 +1,8 @@
+{
+  "filename": "phastCons100way.UCSC.hg19_3.7.2.tar.gz",
+  "maintainer": "Robert Castelo <robert.castelo@upf.edu>",
+  "package": "phastCons100way.UCSC.hg19",
+  "source_ver": "src/contrib/phastCons100way.UCSC.hg19_3.7.2.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/phastCons100way.UCSC.hg19_3.7.2.tar.gz",
+  "version": "3.7.2"
+}
